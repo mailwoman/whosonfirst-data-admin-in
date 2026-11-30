@@ -16,6 +16,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.56377,
     "lbl:longitude":76.564899,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353519: \"Puthuppally\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353519"
+        }
+    ],
     "mps:latitude":9.56377,
     "mps:longitude":76.564899,
     "mz:hierarchy_label":1,
@@ -35,6 +42,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353519,
         "ks:id":"KSCECDFFA851184DE6A11B587F86C9224F"
     },
     "wof:country":"IN",
@@ -49,7 +57,7 @@
         }
     ],
     "wof:id":1830518293,
-    "wof:lastmodified":1683461025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puthuppally",
     "wof:parent_id":1108696345,
     "wof:placetype":"locality",

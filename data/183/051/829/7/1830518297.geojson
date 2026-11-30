@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.5436,
     "lbl:longitude":76.338943,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353580: \"Komalapuram\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353580"
+        }
+    ],
     "mps:latitude":9.5436,
     "mps:longitude":76.338943,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353580,
         "ks:id":"KS251A108D2AFE4FB0A4A79327FF33D288"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518297,
-    "wof:lastmodified":1683461027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Komalapuram",
     "wof:parent_id":890510253,
     "wof:placetype":"locality",

@@ -17,12 +17,27 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":11.163278,
     "lbl:longitude":75.878639,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353555: \"Chelambra\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353555"
+        },
+        {
+            "citation":"GeoNames row 13353555: \"Chelambra\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/13353555"
+        }
+    ],
     "mps:latitude":11.163278,
     "mps:longitude":75.878639,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "name:eng_x_preferred":[
         "Chelembra"
+    ],
+    "name:und_x_variant":[
+        "Chelambra"
     ],
     "src:geom":"karmashapes",
     "src:lbl_centroid":"karmashapes",
@@ -36,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353555,
         "ks:id":"KS87AC7181BF77436DAB69479EE005F299"
     },
     "wof:country":"IN",
@@ -50,7 +66,7 @@
         }
     ],
     "wof:id":1830519355,
-    "wof:lastmodified":1683461476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chelembra",
     "wof:parent_id":890502819,
     "wof:placetype":"locality",

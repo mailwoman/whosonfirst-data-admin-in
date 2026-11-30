@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_165222",
     "lbl:latitude":11.055179,
     "lbl:longitude":75.977569,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353581: \"Vengara\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353581"
+        }
+    ],
     "mps:latitude":11.055179,
     "mps:longitude":75.977569,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353581,
         "ks:id":"KSEA7AF215351E4B7694861E763FE3E896"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830071629,
-    "wof:lastmodified":1683295481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vengara",
     "wof:parent_id":890502819,
     "wof:placetype":"locality",

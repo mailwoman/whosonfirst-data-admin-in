@@ -16,12 +16,27 @@
     "ks:ks_uagg_main":1,
     "lbl:latitude":22.05561,
     "lbl:longitude":80.713342,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353617: \"Malajkhand\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353617"
+        },
+        {
+            "citation":"GeoNames row 13353617: \"Malajkhand\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/13353617"
+        }
+    ],
     "mps:latitude":22.05561,
     "mps:longitude":80.713342,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "name:eng_x_preferred":[
         "Malanjkhand"
+    ],
+    "name:und_x_variant":[
+        "Malajkhand"
     ],
     "src:geom":"karmashapes",
     "src:geom_alt":[
@@ -36,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353617,
         "ks:id":"KS00A24053018A428B8358684614EF2062"
     },
     "wof:country":"IN",
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":1830198355,
-    "wof:lastmodified":1683353064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malanjkhand",
     "wof:parent_id":890508835,
     "wof:placetype":"locality",

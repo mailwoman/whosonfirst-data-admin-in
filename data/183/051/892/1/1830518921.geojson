@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":10.319082,
     "lbl:longitude":76.153739,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353522: \"Perinjanam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353522"
+        }
+    ],
     "mps:latitude":10.319082,
     "mps:longitude":76.153739,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353522,
         "ks:id":"KS99A32042FEC64F2EBBD1BA543C5BDBBA"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518921,
-    "wof:lastmodified":1683461290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perinjanam",
     "wof:parent_id":890508833,
     "wof:placetype":"locality",

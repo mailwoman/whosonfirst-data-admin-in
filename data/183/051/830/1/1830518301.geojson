@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.575489,
     "lbl:longitude":76.315416,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 10629189: \"Kalavoor\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/10629189"
+        }
+    ],
     "mps:latitude":9.575489,
     "mps:longitude":76.315416,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":10629189,
         "ks:id":"KS64AEE3E7AC084AADA942F10680A5298D"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518301,
-    "wof:lastmodified":1683461029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalavoor",
     "wof:parent_id":890510253,
     "wof:placetype":"locality",

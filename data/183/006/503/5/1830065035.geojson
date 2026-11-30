@@ -19,6 +19,13 @@
     "ks:ks_ua_id":"WSFEVO_51129",
     "lbl:latitude":8.394625,
     "lbl:longitude":77.265037,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11655503: \"Triparappu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11655503"
+        }
+    ],
     "mps:latitude":8.394625,
     "mps:longitude":77.265037,
     "mz:hierarchy_label":1,
@@ -41,6 +48,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11655503,
         "ks:id":"KSC0822025B1F947E3A47888F8ED8460EB"
     },
     "wof:country":"IN",
@@ -55,7 +63,7 @@
         }
     ],
     "wof:id":1830065035,
-    "wof:lastmodified":1683292736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thirpparappu",
     "wof:parent_id":890503399,
     "wof:placetype":"locality",

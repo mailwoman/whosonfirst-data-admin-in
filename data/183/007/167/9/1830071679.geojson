@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_166748",
     "lbl:latitude":11.08121,
     "lbl:longitude":75.896664,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353584: \"Moonniyur\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353584"
+        }
+    ],
     "mps:latitude":11.08121,
     "mps:longitude":75.896664,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353584,
         "ks:id":"KS3600D31A523A4A3AA5A5C5166F8C35C3"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830071679,
-    "wof:lastmodified":1683295502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moonniyur",
     "wof:parent_id":890502819,
     "wof:placetype":"locality",

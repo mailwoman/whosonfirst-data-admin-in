@@ -33,6 +33,13 @@
     "ks:ks_ua_id":"WSFEVO_1441164",
     "lbl:latitude":26.94649,
     "lbl:longitude":84.536471,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12503489: \"Chanpatia\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12503489"
+        }
+    ],
     "mps:latitude":26.94649,
     "mps:longitude":84.536471,
     "mz:hierarchy_label":1,
@@ -60,7 +67,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1254505,
+        "gn:id":12503489,
         "ks:id":"KSEB563446BA3D4E5EA55A9A278509194F"
     },
     "wof:country":"IN",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1830192105,
-    "wof:lastmodified":1683357055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tikuliya",
     "wof:parent_id":1830204835,
     "wof:placetype":"neighbourhood",

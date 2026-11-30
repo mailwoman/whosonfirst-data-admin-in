@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":11.320387,
     "lbl:longitude":75.973782,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353535: \"Thazhecode\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353535"
+        }
+    ],
     "mps:latitude":11.320387,
     "mps:longitude":75.973782,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353535,
         "ks:id":"KSF7FB67D94D7443CF99AF512458EBA10A"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830519427,
-    "wof:lastmodified":1683461509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thazhecode",
     "wof:parent_id":890510777,
     "wof:placetype":"locality",

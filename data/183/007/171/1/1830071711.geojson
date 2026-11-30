@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_167620",
     "lbl:latitude":11.07865,
     "lbl:longitude":75.974567,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353532: \"Kannamangalam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353532"
+        }
+    ],
     "mps:latitude":11.07865,
     "mps:longitude":75.974567,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353532,
         "ks:id":"KSC1E0F3D89C614DBEA6BC6C4C66A2A8FB"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830071711,
-    "wof:lastmodified":1683295515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kannamangalam",
     "wof:parent_id":890502819,
     "wof:placetype":"locality",

@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"ESA_3573",
     "lbl:latitude":8.405085,
     "lbl:longitude":77.267107,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11655500: \"Kadayal\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11655500"
+        }
+    ],
     "mps:latitude":8.405085,
     "mps:longitude":77.267107,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11655500,
         "ks:id":"KS2EB71D1A33BE4C0FBF939CB3CB3A7537"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1813620229,
-    "wof:lastmodified":1682971594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadayal",
     "wof:parent_id":890503399,
     "wof:placetype":"locality",

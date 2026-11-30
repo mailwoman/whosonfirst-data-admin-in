@@ -15,6 +15,13 @@
     "ks:ks_ua_id":"ESA_997813",
     "lbl:latitude":23.159388,
     "lbl:longitude":81.956553,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353614: \"Pasan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353614"
+        }
+    ],
     "mps:latitude":23.159388,
     "mps:longitude":81.956553,
     "mz:hierarchy_label":1,
@@ -32,6 +39,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353614,
         "ks:id":"KS009AA6CF0D9B4BF6A8C8C7D30704D7F6"
     },
     "wof:country":"IN",
@@ -46,7 +54,7 @@
         }
     ],
     "wof:id":1813963115,
-    "wof:lastmodified":1683123560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasan",
     "wof:parent_id":1108696249,
     "wof:placetype":"locality",

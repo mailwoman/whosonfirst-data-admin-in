@@ -22,6 +22,12 @@
     "lbl:longitude":76.952869,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102028407 name=City of Lord Anantha language=mal privateuse=variant: \"This is an English gloss of the meaning of the name filed under Malayalam, not a name.\"",
+            "property":"name:mal_x_variant"
+        }
+    ],
     "mps:latitude":8.487468,
     "mps:longitude":76.952869,
     "mz:hierarchy_label":1,
@@ -205,9 +211,6 @@
     ],
     "name:mal_x_preferred":[
         "\u0d24\u0d3f\u0d30\u0d41\u0d35\u0d28\u0d28\u0d4d\u0d24\u0d2a\u0d41\u0d30\u0d02"
-    ],
-    "name:mal_x_variant":[
-        "City of Lord Anantha"
     ],
     "name:mar_x_preferred":[
         "\u0924\u093f\u0930\u0941\u0935\u0928\u0902\u0924\u092a\u0941\u0930\u092e"
@@ -519,7 +522,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690932358,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Thiruvananthapuram",
     "wof:parent_id":890508831,

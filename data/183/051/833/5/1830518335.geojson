@@ -16,12 +16,27 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.59267,
     "lbl:longitude":76.557801,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353548: \"Vijayapuram\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353548"
+        },
+        {
+            "citation":"GeoNames row 13353548: \"Vijayapuram\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/13353548"
+        }
+    ],
     "mps:latitude":9.59267,
     "mps:longitude":76.557801,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "name:eng_x_preferred":[
         "Vijaiapuram"
+    ],
+    "name:und_x_variant":[
+        "Vijayapuram"
     ],
     "src:geom":"karmashapes",
     "src:lbl_centroid":"karmashapes",
@@ -35,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353548,
         "ks:id":"KSC5779FD729A749F8805E3916797E2BA1"
     },
     "wof:country":"IN",
@@ -49,7 +65,7 @@
         }
     ],
     "wof:id":1830518335,
-    "wof:lastmodified":1683461043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vijaiapuram",
     "wof:parent_id":1108696345,
     "wof:placetype":"locality",

@@ -40,6 +40,13 @@
     "lbl:longitude":75.960179,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1256705: \"Sh\u0101hpura\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1256705"
+        }
+    ],
     "mps:latitude":27.382679,
     "mps:longitude":75.960179,
     "mz:hierarchy_label":1,
@@ -150,7 +157,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1256706,
+        "gn:id":1256705,
         "gp:id":29073537,
         "ks:id":"KS6E32FA8CF8BC40DDBE0C4E9B7F692A80",
         "qs_pg:id":1030354,
@@ -185,7 +192,7 @@
         }
     ],
     "wof:id":890507221,
-    "wof:lastmodified":1706239795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahpura",
     "wof:parent_id":890510869,
     "wof:placetype":"locality",

@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.941148,
     "lbl:longitude":76.37378,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353530: \"Thiruvankulam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353530"
+        }
+    ],
     "mps:latitude":9.941148,
     "mps:longitude":76.37378,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353530,
         "ks:id":"KSC7D7D504BC7A4C55BC6F5F435BCC37FF"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518719,
-    "wof:lastmodified":1683461206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thiruvankulam",
     "wof:parent_id":890511191,
     "wof:placetype":"locality",

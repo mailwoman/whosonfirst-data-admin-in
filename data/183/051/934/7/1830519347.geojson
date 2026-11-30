@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":11.227064,
     "lbl:longitude":75.855061,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353534: \"Pantheeramkavu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353534"
+        }
+    ],
     "mps:latitude":11.227064,
     "mps:longitude":75.855061,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353534,
         "ks:id":"KS383CE526FB794260BCD5119126D003B7"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830519347,
-    "wof:lastmodified":1683461473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantheeramkavu",
     "wof:parent_id":890510777,
     "wof:placetype":"locality",

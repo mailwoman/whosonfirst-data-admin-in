@@ -19,6 +19,13 @@
     "ks:ks_ua_id":"ESA_377800",
     "lbl:latitude":16.336659,
     "lbl:longitude":74.966628,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12719976: \"Mudalgi\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12719976"
+        }
+    ],
     "mps:latitude":16.336659,
     "mps:longitude":74.966628,
     "mz:hierarchy_label":1,
@@ -41,6 +48,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12719976,
         "ks:id":"KSC5ACB3ED701D49A2BD11AFD146F02E37"
     },
     "wof:country":"IN",
@@ -55,7 +63,7 @@
         }
     ],
     "wof:id":1813728129,
-    "wof:lastmodified":1683017220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mudalgi",
     "wof:parent_id":1108696325,
     "wof:placetype":"locality",

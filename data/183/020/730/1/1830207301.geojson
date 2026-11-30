@@ -19,6 +19,18 @@
     "ks:ks_uagg_main":1,
     "lbl:latitude":20.102632,
     "lbl:longitude":79.109717,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12503616: \"Bhadravati\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12503616"
+        },
+        {
+            "citation":"GeoNames row 12503616: \"Bhadravati\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/12503616"
+        }
+    ],
     "mps:latitude":20.102632,
     "mps:longitude":79.109717,
     "mz:hierarchy_label":1,
@@ -28,6 +40,9 @@
     ],
     "name:hin_x_preferred":[
         "\u092d\u0926\u094d\u0930\u093e\u0935\u0924\u0940"
+    ],
+    "name:und_x_variant":[
+        "Bhadravati"
     ],
     "src:geom":"karmashapes",
     "src:geom_alt":[
@@ -44,6 +59,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12503616,
         "ks:id":"KSE769C0E167E740059E7D3F82DEE84B99"
     },
     "wof:country":"IN",
@@ -61,7 +77,7 @@
         }
     ],
     "wof:id":1830207301,
-    "wof:lastmodified":1686165139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhadrawati",
     "wof:parent_id":890509297,
     "wof:placetype":"locality",

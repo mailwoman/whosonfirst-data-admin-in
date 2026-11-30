@@ -19,6 +19,13 @@
     "ks:ks_uagg_main":1,
     "lbl:latitude":23.238546,
     "lbl:longitude":87.054372,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1277264: \"B\u0101nkura\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1277264"
+        }
+    ],
     "mps:latitude":23.238546,
     "mps:longitude":87.054372,
     "mz:hierarchy_label":1,
@@ -44,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1277264,
         "ks:id":"KS45A2C20253324E8BACCAC53F456D1A35"
     },
     "wof:country":"IN",
@@ -58,7 +66,7 @@
         }
     ],
     "wof:id":1830117559,
-    "wof:lastmodified":1686165201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bankura",
     "wof:parent_id":890510871,
     "wof:placetype":"locality",

@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_183689",
     "lbl:latitude":11.317557,
     "lbl:longitude":75.799432,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353574: \"Kakkodi\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353574"
+        }
+    ],
     "mps:latitude":11.317557,
     "mps:longitude":75.799432,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353574,
         "ks:id":"KS8BA3E7888D304BD2A19933CB1DB02D74"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830110695,
-    "wof:lastmodified":1683312442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kakkodi",
     "wof:parent_id":890510777,
     "wof:placetype":"locality",

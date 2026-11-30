@@ -17,6 +17,13 @@
     "ks:ks_ua_id":"ESA_39418",
     "lbl:latitude":10.014054,
     "lbl:longitude":76.258613,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11184889: \"Mulavukad\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11184889"
+        }
+    ],
     "mps:latitude":10.014054,
     "mps:longitude":76.258613,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11184889,
         "ks:id":"KSB50660DDED6044F4B94FA0688199E43B"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1813637253,
-    "wof:lastmodified":1682977968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mulavukad",
     "wof:parent_id":890511191,
     "wof:placetype":"locality",

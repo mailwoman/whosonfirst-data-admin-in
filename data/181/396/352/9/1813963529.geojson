@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"ESA_998925",
     "lbl:latitude":23.194734,
     "lbl:longitude":82.354221,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12495083: \"Chirmiri\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12495083"
+        }
+    ],
     "mps:latitude":23.194734,
     "mps:longitude":82.354221,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12495083,
         "ks:id":"KSC0AC59A7B95C4B6B96168E217B57767F"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1813963529,
-    "wof:lastmodified":1683123751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chirmiri",
     "wof:parent_id":1108696175,
     "wof:placetype":"locality",

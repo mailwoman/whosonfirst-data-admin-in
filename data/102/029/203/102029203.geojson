@@ -25,6 +25,13 @@
     "lbl:longitude":76.118613,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1261598: \"Nawanshahr\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1261598"
+        }
+    ],
     "mps:latitude":31.123919,
     "mps:longitude":76.118613,
     "mz:hierarchy_label":1,
@@ -146,7 +153,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1261607,
+        "gn:id":1261598,
         "gp:id":2290389,
         "ks:id":"KS7B0A2FEF479543879FBDC1CAFBE13BA3",
         "qs_pg:id":346024,
@@ -168,7 +175,7 @@
         }
     ],
     "wof:id":102029203,
-    "wof:lastmodified":1690932267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nawanshahr",
     "wof:parent_id":890502845,
     "wof:placetype":"locality",

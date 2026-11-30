@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":8.580829,
     "lbl:longitude":76.920793,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353546: \"Uliyazhathura\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353546"
+        }
+    ],
     "mps:latitude":8.580829,
     "mps:longitude":76.920793,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353546,
         "ks:id":"KS74A646C0315347E9B499D0E28AEE3B7E"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517865,
-    "wof:lastmodified":1683460845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uliyazhathura",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

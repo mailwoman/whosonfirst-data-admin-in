@@ -23,6 +23,13 @@
     "lbl:longitude":79.862893,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12522576: \"Bhupalpally\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12522576"
+        }
+    ],
     "mps:latitude":18.441902,
     "mps:longitude":79.862893,
     "mz:hierarchy_label":1,
@@ -60,6 +67,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12522576,
         "ks:id":"KS6F154891187744F8AB2F3976AFDC76C6"
     },
     "wof:country":"IN",
@@ -77,7 +85,7 @@
         }
     ],
     "wof:id":1393794269,
-    "wof:lastmodified":1682971207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhupalpalle",
     "wof:parent_id":890508819,
     "wof:placetype":"locality",

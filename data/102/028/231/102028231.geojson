@@ -23,6 +23,28 @@
     "lbl:longitude":79.611556,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102028231 name=Hanamkonda district language=eng privateuse=variant: \"These are names of Hanamkonda district and Warangal district, administrative units, attached to the city record.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102028231 name=\u0939\u0928\u092e\u0915\u094b\u0902\u0921\u093e \u091c\u093f\u0932\u094d\u0939\u093e language=mar privateuse=variant: \"These are names of Hanamkonda district and Warangal district, administrative units, attached to the city record.\"",
+            "property":"name:mar_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102028231 name=\u0a1c\u0a3f\u0a32\u0a3c\u0a4d\u0a39\u0a3e \u0a39\u0a28\u0a41\u0a2e\u0a3e\u0a15\u0a4c\u0a02\u0a21\u0a3e language=pan privateuse=variant: \"These are names of Hanamkonda district and Warangal district, administrative units, attached to the city record.\"",
+            "property":"name:pan_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102028231 name=\u0c35\u0c30\u0c02\u0c17\u0c32\u0c4d \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e language=tel privateuse=variant: \"These are names of Hanamkonda district and Warangal district, administrative units, attached to the city record.\"",
+            "property":"name:tel_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102028231 name=\u0c39\u0c28\u0c4d\u0c2e\u0c15\u0c4a\u0c02\u0c21 \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e language=tel privateuse=variant: \"These are names of Hanamkonda district and Warangal district, administrative units, attached to the city record.\"",
+            "property":"name:tel_x_variant"
+        }
+    ],
     "mps:latitude":17.995036,
     "mps:longitude":79.564073,
     "mz:hierarchy_label":1,
@@ -82,9 +104,6 @@
     ],
     "name:eng_x_preferred":[
         "Warangal"
-    ],
-    "name:eng_x_variant":[
-        "Hanamkonda district"
     ],
     "name:epo_x_preferred":[
         "Warangal"
@@ -159,8 +178,7 @@
         "\u0935\u093e\u0930\u0902\u0917\u0932"
     ],
     "name:mar_x_variant":[
-        "\u0935\u093e\u0930\u0902\u0917\u0933",
-        "\u0939\u0928\u092e\u0915\u094b\u0902\u0921\u093e \u091c\u093f\u0932\u094d\u0939\u093e"
+        "\u0935\u093e\u0930\u0902\u0917\u0933"
     ],
     "name:mlg_x_preferred":[
         "Warangal"
@@ -194,9 +212,6 @@
     ],
     "name:pan_x_preferred":[
         "\u0a35\u0a3e\u0a30\u0a70\u0a17\u0a32"
-    ],
-    "name:pan_x_variant":[
-        "\u0a1c\u0a3f\u0a32\u0a3c\u0a4d\u0a39\u0a3e \u0a39\u0a28\u0a41\u0a2e\u0a3e\u0a15\u0a4c\u0a02\u0a21\u0a3e"
     ],
     "name:pol_x_preferred":[
         "Warangal"
@@ -236,10 +251,6 @@
     ],
     "name:tel_x_preferred":[
         "\u0c35\u0c30\u0c02\u0c17\u0c32\u0c4d"
-    ],
-    "name:tel_x_variant":[
-        "\u0c35\u0c30\u0c02\u0c17\u0c32\u0c4d \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e",
-        "\u0c39\u0c28\u0c4d\u0c2e\u0c15\u0c4a\u0c02\u0c21 \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
     ],
     "name:tha_x_preferred":[
         "\u0e27\u0e32\u0e23\u0e31\u0e19\u0e04\u0e25"
@@ -424,7 +435,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690932387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Warangal",
     "wof:parent_id":890508819,
     "wof:placetype":"locality",

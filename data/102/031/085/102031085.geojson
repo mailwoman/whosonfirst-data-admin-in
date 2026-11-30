@@ -22,6 +22,13 @@
     "lbl:longitude":74.953285,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1276070: \"Bathinda\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1276070"
+        }
+    ],
     "mps:latitude":30.208225,
     "mps:longitude":74.953285,
     "mz:hierarchy_label":1,
@@ -272,7 +279,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"122d0924-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":6690741,
+        "gn:id":1276070,
         "gp:id":2294961,
         "ks:id":"KS1518BD32902849FAA686BAB6B108C2C6",
         "qs_pg:id":896435,
@@ -302,7 +309,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690932131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bathinda",
     "wof:parent_id":890511131,
     "wof:placetype":"locality",

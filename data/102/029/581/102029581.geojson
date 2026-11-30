@@ -22,6 +22,13 @@
     "lbl:longitude":92.951163,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12523448: \"Lanka\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12523448"
+        }
+    ],
     "mps:latitude":25.920989,
     "mps:longitude":92.951163,
     "mz:hierarchy_label":1,
@@ -96,7 +103,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1265080,
+        "gn:id":12523448,
         "gp:id":29151944,
         "ks:id":"KS5986B57DA65E49CFB7E9D4EEBBABC037",
         "wd:id":"Q3826924",
@@ -118,7 +125,7 @@
         }
     ],
     "wof:id":102029581,
-    "wof:lastmodified":1690932277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lanka",
     "wof:parent_id":890507393,
     "wof:placetype":"locality",

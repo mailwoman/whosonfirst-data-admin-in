@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":8.45568,
     "lbl:longitude":77.014584,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353583: \"Pallichal\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353583"
+        }
+    ],
     "mps:latitude":8.45568,
     "mps:longitude":77.014584,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353583,
         "ks:id":"KS2237BE60E1F04537875BA093F6E5CDC1"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517823,
-    "wof:lastmodified":1683460828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pallichal",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

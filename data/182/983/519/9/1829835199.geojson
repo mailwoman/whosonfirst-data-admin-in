@@ -16,6 +16,13 @@
     "ks:ks_ua_id":"ESA_1664536",
     "lbl:latitude":29.90912,
     "lbl:longitude":74.174867,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12501475: \"Sadulshahar\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12501475"
+        }
+    ],
     "mps:latitude":29.90912,
     "mps:longitude":74.174867,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12501475,
         "ks:id":"KS000FFAC674CE490989B04E17C4453CA1"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1829835199,
-    "wof:lastmodified":1683188221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadulshahar",
     "wof:parent_id":890508865,
     "wof:placetype":"locality",

@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.216761,
     "lbl:longitude":76.459291,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353521: \"Muthukulam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353521"
+        }
+    ],
     "mps:latitude":9.216761,
     "mps:longitude":76.459291,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353521,
         "ks:id":"KS230AB091AAF849FA8D31112664543EDE"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518015,
-    "wof:lastmodified":1683460908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muthukulam",
     "wof:parent_id":890510253,
     "wof:placetype":"locality",

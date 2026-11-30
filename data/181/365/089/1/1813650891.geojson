@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"ESA_146812",
     "lbl:latitude":12.306491,
     "lbl:longitude":76.297192,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1269873: \"Huns\u016br\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1269873"
+        }
+    ],
     "mps:latitude":12.306491,
     "mps:longitude":76.297192,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1269873,
         "ks:id":"KSE2435EEACAC84BFA9BB39490EE1EE867"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1813650891,
-    "wof:lastmodified":1682983123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hunsur",
     "wof:parent_id":890510867,
     "wof:placetype":"locality",

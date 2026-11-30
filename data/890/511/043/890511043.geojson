@@ -14,6 +14,13 @@
     "lbl:bbox":"76.319874,9.648308,76.359874,9.688308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 10792588: \"Cherthala\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/10792588"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -136,6 +143,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":10792588,
         "gp:id":2286287,
         "qs_pg:id":970857,
         "wd:id":"Q888665",
@@ -154,7 +162,7 @@
         }
     ],
     "wof:id":890511043,
-    "wof:lastmodified":1690933405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cherthala",
     "wof:parent_id":890510253,
     "wof:placetype":"locality",

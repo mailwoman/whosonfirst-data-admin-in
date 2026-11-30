@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_1406322",
     "lbl:latitude":26.256548,
     "lbl:longitude":85.167298,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12519055: \"Motipur\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12519055"
+        }
+    ],
     "mps:latitude":26.256548,
     "mps:longitude":85.167298,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12519055,
         "ks:id":"KS420E5C50712447C182EE79C759F230C0"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830098851,
-    "wof:lastmodified":1683307222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Motipur",
     "wof:parent_id":890503171,
     "wof:placetype":"locality",

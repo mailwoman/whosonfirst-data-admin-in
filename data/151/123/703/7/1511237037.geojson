@@ -18,6 +18,28 @@
     "lbl:longitude":88.34115,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1511237037 name=Provinsi Bali language=ceb privateuse=preferred: \"These rows mean 'Bali province' or 'Bali island' and belong to the Indonesian island, not to Bally in Howrah district.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1511237037 name=Bali provints language=est privateuse=preferred: \"These rows mean 'Bali province' or 'Bali island' and belong to the Indonesian island, not to Bally in Howrah district.\"",
+            "property":"name:est_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1511237037 name=\u30d0\u30ea\u5dde language=jpn privateuse=preferred: \"These rows mean 'Bali province' or 'Bali island' and belong to the Indonesian island, not to Bally in Howrah district.\"",
+            "property":"name:jpn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1511237037 name=\ubc1c\ub9ac\uc8fc language=kor privateuse=preferred: \"These rows mean 'Bali province' or 'Bali island' and belong to the Indonesian island, not to Bally in Howrah district.\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1511237037 name=\u5df4\u5398\u5c9b language=zho privateuse=preferred: \"These rows mean 'Bali province' or 'Bali island' and belong to the Indonesian island, not to Bally in Howrah district.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -37,12 +59,6 @@
     "name:ben_x_preferred":[
         "\u09ac\u09be\u09b2\u09bf"
     ],
-    "name:ceb_x_preferred":[
-        "Provinsi Bali"
-    ],
-    "name:est_x_preferred":[
-        "Bali provints"
-    ],
     "name:fra_x_preferred":[
         "Bali"
     ],
@@ -61,14 +77,8 @@
     "name:jav_x_preferred":[
         "Bali"
     ],
-    "name:jpn_x_preferred":[
-        "\u30d0\u30ea\u5dde"
-    ],
     "name:kan_x_preferred":[
         "\u0cac\u0cbe\u0cb2\u0cbf"
-    ],
-    "name:kor_x_preferred":[
-        "\ubc1c\ub9ac\uc8fc"
     ],
     "name:lav_x_preferred":[
         "Bali"
@@ -108,9 +118,6 @@
     ],
     "name:war_x_preferred":[
         "Bali"
-    ],
-    "name:zho_x_preferred":[
-        "\u5df4\u5398\u5c9b"
     ],
     "qs_pg:aaroncc":"IN",
     "qs_pg:gn_country":"IN",
@@ -171,7 +178,7 @@
         }
     ],
     "wof:id":1511237037,
-    "wof:lastmodified":1686162373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bali",
     "wof:parent_id":-1,
     "wof:placetype":"neighbourhood",

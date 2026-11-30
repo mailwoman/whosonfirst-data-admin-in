@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_52875",
     "lbl:latitude":8.489454,
     "lbl:longitude":77.015782,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353552: \"Vilavoorkkal\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353552"
+        }
+    ],
     "mps:latitude":8.489454,
     "mps:longitude":77.015782,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353552,
         "ks:id":"KS851EA1C4E163485BB785942E0F0B947A"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830065101,
-    "wof:lastmodified":1683292763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vilavoorkkal",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

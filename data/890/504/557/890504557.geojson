@@ -37,6 +37,13 @@
     "lbl:longitude":83.029711,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1258642: \"R\u0101mnagar\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1258642"
+        }
+    ],
     "mps:latitude":25.26907,
     "mps:longitude":83.029711,
     "mz:hierarchy_label":1,
@@ -148,7 +155,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1258637,
+        "gn:id":1258642,
         "gp:id":2291123,
         "ks:id":"KS3647864FFB104362ABF81BA2FD8BABFA",
         "qs_pg:id":131318,
@@ -182,7 +189,7 @@
         }
     ],
     "wof:id":890504557,
-    "wof:lastmodified":1706239793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramnagar",
     "wof:parent_id":890510613,
     "wof:placetype":"locality",

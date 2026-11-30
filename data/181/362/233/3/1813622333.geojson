@@ -19,6 +19,13 @@
     "ks:ks_ua_id":"ESA_7039",
     "lbl:latitude":8.73786,
     "lbl:longitude":78.105195,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11676044: \"Attimarappatti\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11676044"
+        }
+    ],
     "mps:latitude":8.73786,
     "mps:longitude":78.105195,
     "mz:hierarchy_label":1,
@@ -41,6 +48,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11676044,
         "ks:id":"KS0BE138E9EBAE41DFA1BDE1981CD7F864"
     },
     "wof:country":"IN",
@@ -55,7 +63,7 @@
         }
     ],
     "wof:id":1813622333,
-    "wof:lastmodified":1682972374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Athimarapatti",
     "wof:parent_id":890510039,
     "wof:placetype":"locality",

@@ -19,6 +19,13 @@
     "ks:ks_uagg_main":1,
     "lbl:latitude":30.678355,
     "lbl:longitude":75.825556,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13494596: \"Ahmedgarh\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13494596"
+        }
+    ],
     "mps:latitude":30.678355,
     "mps:longitude":75.825556,
     "mz:hierarchy_label":1,
@@ -38,6 +45,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13494596,
         "ks:id":"KSCD20006D54F449BB85111B98500F6E66"
     },
     "wof:country":"IN",
@@ -52,7 +60,7 @@
         }
     ],
     "wof:id":1830123697,
-    "wof:lastmodified":1683320250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmedgarh",
     "wof:parent_id":1108695749,
     "wof:placetype":"locality",

@@ -27,6 +27,13 @@
     "lbl:bbox":"75.20304,33.55672,75.24304,33.59672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12519446: \"Dooru Verinag\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12519446"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1272364
+        "gn:id":12519446
     },
     "wof:country":"IN",
     "wof:geomhash":"ca12f0aa7bb4cabdc8a1354876875831",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1277063317,
-    "wof:lastmodified":1672957649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doru",
     "wof:parent_id":1108695721,
     "wof:placetype":"locality",

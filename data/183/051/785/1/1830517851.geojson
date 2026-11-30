@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":8.477776,
     "lbl:longitude":77.044057,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353563: \"Malayinkeezhu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353563"
+        }
+    ],
     "mps:latitude":8.477776,
     "mps:longitude":77.044057,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353563,
         "ks:id":"KS979AC16D07754780908AE12C267C115E"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517851,
-    "wof:lastmodified":1683460840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malayinkeezhu",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

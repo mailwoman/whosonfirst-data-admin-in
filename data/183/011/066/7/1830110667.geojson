@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_169056",
     "lbl:latitude":11.113059,
     "lbl:longitude":75.883365,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353553: \"Thenhippalam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353553"
+        }
+    ],
     "mps:latitude":11.113059,
     "mps:longitude":75.883365,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353553,
         "ks:id":"KS229F0A1EAE724BF6B842D8A20025A2C1"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830110667,
-    "wof:lastmodified":1683312430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thenhippalam",
     "wof:parent_id":890502819,
     "wof:placetype":"locality",

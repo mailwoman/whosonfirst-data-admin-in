@@ -19,6 +19,13 @@
     "ks:ks_uagg_main":1,
     "lbl:latitude":23.186743,
     "lbl:longitude":81.55759,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353618: \"Dhanpuri\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353618"
+        }
+    ],
     "mps:latitude":23.186743,
     "mps:longitude":81.55759,
     "mz:hierarchy_label":1,
@@ -38,6 +45,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353618,
         "ks:id":"KS159A0F5409E44643B06FB32A75151B87"
     },
     "wof:country":"IN",
@@ -52,7 +60,7 @@
         }
     ],
     "wof:id":1830115555,
-    "wof:lastmodified":1683314863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhanpuri",
     "wof:parent_id":890510421,
     "wof:placetype":"locality",

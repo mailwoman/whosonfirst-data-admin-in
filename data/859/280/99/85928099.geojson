@@ -14,6 +14,16 @@
     "lbl:latitude":28.655673,
     "lbl:longitude":77.229887,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names(id=85928099, name='Chandni Chowk', language='eng', privateuse='variant'); db/poi/landmarks.db landmark_name(name_key='chandni chowk', qid='Q3236763'), the record's wd:id: \"Chandni Chowk\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names(id=85928099, name='Chandni Chowk Area', language='eng', privateuse='preferred'); spr(id=85928099).name: \"Chandni Chowk Area\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":28.655713,
     "mps:longitude":77.23015,
     "mz:hierarchy_label":1,
@@ -42,10 +52,10 @@
         "\u010c\u00e1ndn\u00ed \u010dauk"
     ],
     "name:eng_x_preferred":[
-        "Chandni Chowk Area"
+        "Chandni Chowk"
     ],
     "name:eng_x_variant":[
-        "Chandni Chowk"
+        "Chandni Chowk Area"
     ],
     "name:fra_x_preferred":[
         "Chandni Chowk"
@@ -175,7 +185,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690932468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chandni Chowk Area",
     "wof:parent_id":102030425,
     "wof:placetype":"neighbourhood",

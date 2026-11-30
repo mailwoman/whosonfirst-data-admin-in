@@ -19,6 +19,13 @@
     "ks:ks_ua_id":"ESA_39608",
     "lbl:latitude":10.044411,
     "lbl:longitude":78.751854,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11663179: \"Sankarapatti\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11663179"
+        }
+    ],
     "mps:latitude":10.044411,
     "mps:longitude":78.751854,
     "mz:hierarchy_label":1,
@@ -38,6 +45,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11663179,
         "ks:id":"KSD72787D220B14A7EBDD88290A1BCE1A9"
     },
     "wof:country":"IN",
@@ -52,7 +60,7 @@
         }
     ],
     "wof:id":1813637369,
-    "wof:lastmodified":1682978012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankarapuram",
     "wof:parent_id":890509017,
     "wof:placetype":"locality",

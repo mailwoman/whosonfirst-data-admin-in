@@ -21,6 +21,13 @@
     "lbl:longitude":76.365545,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353538: \"Muhamma\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353538"
+        }
+    ],
     "mps:latitude":9.604979,
     "mps:longitude":76.365545,
     "mz:hierarchy_label":1,
@@ -104,6 +111,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353538,
         "gp:id":28999222,
         "ks:id":"KS7C6A23E4B1DB4B0D9F5A023E78656213",
         "qs_pg:id":1232561,
@@ -126,7 +134,7 @@
         }
     ],
     "wof:id":890502437,
-    "wof:lastmodified":1690933056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muhamma",
     "wof:parent_id":890510253,
     "wof:placetype":"locality",

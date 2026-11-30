@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":8.663613,
     "lbl:longitude":76.801541,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353551: \"Kizhuvalam-Koonthalloor\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353551"
+        }
+    ],
     "mps:latitude":8.663613,
     "mps:longitude":76.801541,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353551,
         "ks:id":"KS26F0B42D29E54CF89F34C15EC7A126A0"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517871,
-    "wof:lastmodified":1683460848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizhuvalam-Koonthalloor",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

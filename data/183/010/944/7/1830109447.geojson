@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"ESA_1135504",
     "lbl:latitude":23.673529,
     "lbl:longitude":85.020928,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11624842: \"Churi\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11624842"
+        }
+    ],
     "mps:latitude":23.673529,
     "mps:longitude":85.020928,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11624842,
         "ks:id":"KSB830CFF41BD44CE99F045962D512F76E"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830109447,
-    "wof:lastmodified":1683311856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Churi",
     "wof:parent_id":890509007,
     "wof:placetype":"locality",

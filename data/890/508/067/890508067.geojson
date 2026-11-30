@@ -23,6 +23,13 @@
     "lbl:longitude":79.707656,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 9408449: \"Srikalahasti\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9408449"
+        }
+    ],
     "mps:latitude":13.752669,
     "mps:longitude":79.707656,
     "mz:hierarchy_label":1,
@@ -151,6 +158,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":9408449,
         "gp:id":2294108,
         "ks:id":"KS2B3322297C724DAFA9DD10F41A470283",
         "qs_pg:id":1134407,
@@ -173,7 +181,7 @@
         }
     ],
     "wof:id":890508067,
-    "wof:lastmodified":1690933477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srikalahasti",
     "wof:parent_id":890508207,
     "wof:placetype":"locality",

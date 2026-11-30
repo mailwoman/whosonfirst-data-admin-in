@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"WSFEVO_202042",
     "lbl:latitude":11.710792,
     "lbl:longitude":75.545845,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6619506: \"Chockli\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6619506"
+        }
+    ],
     "mps:latitude":11.710792,
     "mps:longitude":75.545845,
     "mz:hierarchy_label":1,
@@ -37,6 +44,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6619506,
         "ks:id":"KS34CDD8B93E964E13A5FC91CBBDD227AC"
     },
     "wof:country":"IN",
@@ -51,7 +59,7 @@
         }
     ],
     "wof:id":1830072569,
-    "wof:lastmodified":1683295868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chockli",
     "wof:parent_id":890503071,
     "wof:placetype":"locality",

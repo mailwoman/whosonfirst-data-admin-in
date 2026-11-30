@@ -17,6 +17,13 @@
     "ks:ks_type":"URBAN",
     "lbl:latitude":8.266637,
     "lbl:longitude":77.146498,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13494711: \"Ezhudesam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13494711"
+        }
+    ],
     "mps:latitude":8.266637,
     "mps:longitude":77.146498,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13494711,
         "ks:id":"KS731DEFD4E42045F8B79B049ECE4E5FE8"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517559,
-    "wof:lastmodified":1683460714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ezhudesam",
     "wof:parent_id":890503399,
     "wof:placetype":"locality",

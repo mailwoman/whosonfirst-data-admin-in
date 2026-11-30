@@ -21,6 +21,13 @@
     "ks:ks_uagg_main":0,
     "lbl:latitude":10.92611,
     "lbl:longitude":78.0941,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11657313: \"T\u0101ndoni\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11657313"
+        }
+    ],
     "mps:latitude":10.92611,
     "mps:longitude":78.0941,
     "mz:hierarchy_label":1,
@@ -44,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11657313,
         "ks:id":"KSF36F0BD37AEE46778884E537AF470251"
     },
     "wof:country":"IN",
@@ -58,7 +66,7 @@
         }
     ],
     "wof:id":1830745723,
-    "wof:lastmodified":1683568234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thanthoni",
     "wof:parent_id":890504243,
     "wof:placetype":"locality",

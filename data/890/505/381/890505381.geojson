@@ -40,6 +40,13 @@
     "lbl:longitude":77.452884,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1258598: \"R\u0101mpur\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1258598"
+        }
+    ],
     "mps:latitude":29.805997,
     "mps:longitude":77.452884,
     "mz:hierarchy_label":1,
@@ -181,7 +188,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1258599,
+        "gn:id":1258598,
         "gp:id":2295463,
         "ks:id":"KS1B9CCE9C50D940BF82CA6BF4631816C4",
         "qs_pg:id":273894,
@@ -211,7 +218,7 @@
         }
     ],
     "wof:id":890505381,
-    "wof:lastmodified":1706239794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rampur",
     "wof:parent_id":890504131,
     "wof:placetype":"locality",

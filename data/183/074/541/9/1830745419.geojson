@@ -19,6 +19,13 @@
     "ks:ks_uagg_main":0,
     "lbl:latitude":10.755368,
     "lbl:longitude":78.809169,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11662151: \"Tuv\u0101gudi\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11662151"
+        }
+    ],
     "mps:latitude":10.755368,
     "mps:longitude":78.809169,
     "mz:hierarchy_label":1,
@@ -82,6 +89,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11662151,
         "gp:id":2294476,
         "ks:id":"KSED6F75121CEE40D2917A68170897D3B8",
         "qs_pg:id":1134463,
@@ -100,7 +108,7 @@
         }
     ],
     "wof:id":1830745419,
-    "wof:lastmodified":1690934031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thuvakudi",
     "wof:parent_id":890508369,
     "wof:placetype":"locality",

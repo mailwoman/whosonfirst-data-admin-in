@@ -17,6 +17,12 @@
     "lbl:longitude":74.8002,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108695711 name=Srinagar: \"Srinagar city is the seat of Srinagar district, and a current county record named Srinagar exists at 34.167,74.897; Baramulla is the neighbouring district to the west.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":34.08582,
     "mps:longitude":74.8002,
     "mz:hierarchy_label":1,
@@ -462,12 +468,12 @@
     "src:population":"geonames",
     "wd:wordcount":3704,
     "wof:belongsto":[
-        1796791507,
         85632427,
-        102191569,
+        85632469,
         85632659,
-        1108695707,
-        85632469
+        102191569,
+        1108695711,
+        1796791507
     ],
     "wof:breaches":[],
     "wof:capital_of":[
@@ -490,7 +496,7 @@
         {
             "continent_id":102191569,
             "country_id":85632659,
-            "county_id":1108695707,
+            "county_id":1108695711,
             "disputed_id":85632427,
             "locality_id":102028565,
             "region_id":1796791507
@@ -498,7 +504,7 @@
         {
             "continent_id":102191569,
             "country_id":85632469,
-            "county_id":1108695707,
+            "county_id":1108695711,
             "disputed_id":85632427,
             "locality_id":102028565,
             "region_id":1796791507
@@ -508,10 +514,10 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690932377,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Srinagar",
-    "wof:parent_id":1108695707,
+    "wof:parent_id":1108695711,
     "wof:placetype":"locality",
     "wof:population":975857,
     "wof:population_rank":11,

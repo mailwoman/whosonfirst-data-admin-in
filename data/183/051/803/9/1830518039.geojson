@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.080972,
     "lbl:longitude":76.571524,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353539: \"Thodiyoor\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353539"
+        }
+    ],
     "mps:latitude":9.080972,
     "mps:longitude":76.571524,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353539,
         "ks:id":"KS23F24D9F694849E68A6D2C90E06D7C46"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518039,
-    "wof:lastmodified":1683460918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thodiyoor",
     "wof:parent_id":890507255,
     "wof:placetype":"locality",

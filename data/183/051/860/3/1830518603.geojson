@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":9.93426,
     "lbl:longitude":76.321407,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11185833: \"Maradu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11185833"
+        }
+    ],
     "mps:latitude":9.93426,
     "mps:longitude":76.321407,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11185833,
         "ks:id":"KSF6760BD2606843CE980DFFF415ACA58B"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518603,
-    "wof:lastmodified":1683461156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maradu",
     "wof:parent_id":890511191,
     "wof:placetype":"locality",

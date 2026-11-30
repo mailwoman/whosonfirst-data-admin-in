@@ -18,6 +18,13 @@
     "ks:ks_ua_id":"ESA_426904",
     "lbl:latitude":18.785736,
     "lbl:longitude":73.343808,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1266666: \"Khopoli\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1266666"
+        }
+    ],
     "mps:latitude":18.785736,
     "mps:longitude":73.343808,
     "mz:hierarchy_label":1,
@@ -40,6 +47,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1266666,
         "ks:id":"KSE2C076DB835D499696A4ABAE574E8570"
     },
     "wof:country":"IN",
@@ -54,7 +62,7 @@
         }
     ],
     "wof:id":1813753505,
-    "wof:lastmodified":1686163434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khopoli",
     "wof:parent_id":1108696305,
     "wof:placetype":"locality",

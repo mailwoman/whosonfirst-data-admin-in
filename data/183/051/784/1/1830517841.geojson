@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":8.405585,
     "lbl:longitude":77.007795,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353558: \"Venganoor\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353558"
+        }
+    ],
     "mps:latitude":8.405585,
     "mps:longitude":77.007795,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353558,
         "ks:id":"KS88DFF3E849DD4684884336405AAA1F35"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517841,
-    "wof:lastmodified":1683460835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Venganoor",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

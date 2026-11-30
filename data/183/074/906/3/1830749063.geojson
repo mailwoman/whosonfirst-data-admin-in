@@ -19,6 +19,13 @@
     "ks:ks_uagg_main":0,
     "lbl:latitude":13.60824,
     "lbl:longitude":79.45047,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13156771: \"Tiruchanur\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13156771"
+        }
+    ],
     "mps:latitude":13.60824,
     "mps:longitude":79.45047,
     "mz:hierarchy_label":1,
@@ -38,6 +45,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13156771,
         "ks:id":"KS4AFA474D9DF24EC285FCAB5A0C317BC1"
     },
     "wof:country":"IN",
@@ -52,7 +60,7 @@
         }
     ],
     "wof:id":1830749063,
-    "wof:lastmodified":1683569740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiruchanur",
     "wof:parent_id":890508207,
     "wof:placetype":"locality",

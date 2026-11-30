@@ -13,6 +13,20 @@
     "iso:country":"IN",
     "lbl:bbox":"77.2338,28.636645,77.2438,28.646645",
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr(id=890511287).name; db/poi/landmarks.db landmark_name(name_key='chandni chowk', qid='Q3236763'): \"spr.name = Chandni Mahal; Q3236763 Chandni Chowk settlement IN 28.65596, 77.23392\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names(id=890511287, name='\u091a\u093e\u0901\u0926\u0928\u0940 \u091a\u094c\u0915', language='hin', privateuse='preferred'); names(id=85928099, name='\u091a\u093e\u0901\u0926\u0928\u0940 \u091a\u094c\u0915', language='hin', privateuse='variant'): \"\u091a\u093e\u0901\u0926\u0928\u0940 \u091a\u094c\u0915\"",
+            "property":"name:hin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr(id=890511287).name: \"Chandni Mahal\"",
+            "property":"name:eng_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -24,13 +38,10 @@
         "\u010c\u00e1ndn\u00ed \u010dauk"
     ],
     "name:eng_x_preferred":[
-        "Chandni Chowk"
+        "Chandni Mahal"
     ],
     "name:fra_x_preferred":[
         "Chandni Chowk"
-    ],
-    "name:hin_x_preferred":[
-        "\u091a\u093e\u0901\u0926\u0928\u0940 \u091a\u094c\u0915"
     ],
     "name:ind_x_preferred":[
         "Chandni Chowk"
@@ -130,7 +141,7 @@
         }
     ],
     "wof:id":890511287,
-    "wof:lastmodified":1690933381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chandni Mahal",
     "wof:parent_id":102030425,
     "wof:placetype":"neighbourhood",

@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":8.429601,
     "lbl:longitude":77.001695,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353570: \"Kalliyoor\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353570"
+        }
+    ],
     "mps:latitude":8.429601,
     "mps:longitude":77.001695,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353570,
         "ks:id":"KS01A373A686E244E4A6554130D0DFD755"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830517847,
-    "wof:lastmodified":1683460838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalliyoor",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

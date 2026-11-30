@@ -31,6 +31,13 @@
     "ks:ks_uagg_main":0,
     "lbl:latitude":12.982272,
     "lbl:longitude":80.128173,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 9972722: \"Anakaputhur\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9972722"
+        }
+    ],
     "mps:latitude":12.982272,
     "mps:longitude":80.128173,
     "mz:hierarchy_label":1,
@@ -48,7 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1465875,
+        "gn:id":9972722,
         "ks:id":"KSC64FF3E2DB544FB69FBF3203BF926D62"
     },
     "wof:country":"IN",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1830747935,
-    "wof:lastmodified":1683569226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anakaputtur",
     "wof:parent_id":890509125,
     "wof:placetype":"locality",

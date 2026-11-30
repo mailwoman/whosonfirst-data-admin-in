@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":10.334219,
     "lbl:longitude":76.137618,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353557: \"Kaipamangalam\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353557"
+        }
+    ],
     "mps:latitude":10.334219,
     "mps:longitude":76.137618,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353557,
         "ks:id":"KS2E938359BD49430CAEA42F8C4F6B8A81"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830518913,
-    "wof:lastmodified":1683461288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaipamangalam",
     "wof:parent_id":890508833,
     "wof:placetype":"locality",

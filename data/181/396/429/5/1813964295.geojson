@@ -16,6 +16,13 @@
     "ks:ks_ua_id":"ESA_1000948",
     "lbl:latitude":23.256156,
     "lbl:longitude":82.122555,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353616: \"Bijuri\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353616"
+        }
+    ],
     "mps:latitude":23.256156,
     "mps:longitude":82.122555,
     "mz:hierarchy_label":1,
@@ -33,6 +40,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353616,
         "ks:id":"KS3636EF0B000848719581DA0B91B4A72B"
     },
     "wof:country":"IN",
@@ -47,7 +55,7 @@
         }
     ],
     "wof:id":1813964295,
-    "wof:lastmodified":1683124102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bijuri",
     "wof:parent_id":1108696249,
     "wof:placetype":"locality",

@@ -17,6 +17,13 @@
     "ks:ks_type":"VILLAGE",
     "lbl:latitude":11.167565,
     "lbl:longitude":75.829392,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13353526: \"Karuvanthuruthy\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13353526"
+        }
+    ],
     "mps:latitude":11.167565,
     "mps:longitude":75.829392,
     "mz:hierarchy_label":1,
@@ -36,6 +43,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13353526,
         "ks:id":"KSDA81F228DE1A478B809F289600827425"
     },
     "wof:country":"IN",
@@ -50,7 +58,7 @@
         }
     ],
     "wof:id":1830519341,
-    "wof:lastmodified":1683461470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karuvanthuruthy",
     "wof:parent_id":890510777,
     "wof:placetype":"locality",
